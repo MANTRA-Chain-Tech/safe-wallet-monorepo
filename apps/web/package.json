@@ -76,7 +76,7 @@
     "@safe-global/protocol-kit": "^5.2.25",
     "@safe-global/safe-apps-sdk": "^9.1.0",
     "@safe-global/safe-deployments": "^1.37.52",
-    "@safe-global/safe-modules-deployments": "^2.2.24",
+    "@safe-global/safe-modules-deployments": "patch:@safe-global/safe-modules-deployments@npm%3A2.2.24#~/.yarn/patches/@safe-global-safe-modules-deployments-npm-2.2.24-ab95306b7d.patch",
     "@safe-global/store": "workspace:^",
     "@safe-global/theme": "workspace:^",
     "@sentry/react": "^7.91.0",

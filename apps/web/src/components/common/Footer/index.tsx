@@ -10,7 +10,8 @@ import ExternalLink from '../ExternalLink'
 import MUILink from '@mui/material/Link'
 import { useIsOfficialHost } from '@/hooks/useIsOfficialHost'
 import { HELP_CENTER_URL } from '@safe-global/utils/config/constants'
-import { IS_PRODUCTION, COMMIT_HASH } from '@/config/constants'
+import { BRAND_NAME, IS_PRODUCTION, COMMIT_HASH } from '@/config/constants'
+import { findTemplateLink } from '@/utils/templateConfig'
 import type { FooterProps } from './footer.type'
 
 const footerPages = [
@@ -90,7 +91,25 @@ const Footer: React.FC<FooterProps> = ({
             )}
           </>
         ) : (
-          <li>This is an unofficial distribution of the app</li>
+          <>
+            <li>
+              <Typography variant="caption">
+                {'©' + new Date().getFullYear() + ' ' + BRAND_NAME}
+              </Typography>
+            </li>
+
+            <li>
+              <FooterLink href={getHref(AppRoutes.cookie)}>Cookie policy</FooterLink>
+            </li>
+            {!findTemplateLink('Terms') && (
+              <li>
+                <FooterLink href={getHref(AppRoutes.terms)}>Terms</FooterLink>
+              </li>
+            )}
+            <li>
+              <FooterLink href={getHref(AppRoutes.settings.index)}>Preferences</FooterLink>
+            </li>
+          </>
         )}
 
         <li>

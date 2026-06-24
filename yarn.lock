@@ -13431,10 +13431,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@safe-global/safe-modules-deployments@npm:^2.2.23, @safe-global/safe-modules-deployments@npm:^2.2.24":
+"@safe-global/safe-modules-deployments@npm:2.2.24":
   version: 2.2.24
   resolution: "@safe-global/safe-modules-deployments@npm:2.2.24"
   checksum: 10/d10a39dc939f6f5522a98367eb42948befffd310d063757325a77e0e6ec60d7df6b4c63ca3a0e84bfb75b6624373a867e08372f84c2a64319f35cbce1375fffd
+  languageName: node
+  linkType: hard
+
+"@safe-global/safe-modules-deployments@patch:@safe-global/safe-modules-deployments@npm%3A2.2.24#~/.yarn/patches/@safe-global-safe-modules-deployments-npm-2.2.24-ab95306b7d.patch":
+  version: 2.2.24
+  resolution: "@safe-global/safe-modules-deployments@patch:@safe-global/safe-modules-deployments@npm%3A2.2.24#~/.yarn/patches/@safe-global-safe-modules-deployments-npm-2.2.24-ab95306b7d.patch::version=2.2.24&hash=0b1e65"
+  checksum: 10/b9a1089808aa6dd7edd3967bd5b31be796b50fa1cf53467c3982d8a359fcf6b9ddb8b4d4c6d85a970f5cd4f1f7a7d96c1305b6bb0ac75eb30d1a4f75b184f1d6
   languageName: node
   linkType: hard
 
@@ -13650,7 +13657,7 @@ __metadata:
     "@safe-global/protocol-kit": "npm:^5.2.25"
     "@safe-global/safe-apps-sdk": "npm:^9.1.0"
     "@safe-global/safe-deployments": "npm:^1.37.52"
-    "@safe-global/safe-modules-deployments": "npm:^2.2.24"
+    "@safe-global/safe-modules-deployments": "patch:@safe-global/safe-modules-deployments@npm%3A2.2.24#~/.yarn/patches/@safe-global-safe-modules-deployments-npm-2.2.24-ab95306b7d.patch"
     "@safe-global/store": "workspace:^"
     "@safe-global/test": "workspace:^"
     "@safe-global/theme": "workspace:^"

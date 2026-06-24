@@ -21,7 +21,7 @@ export const GATEWAY_URL_PRODUCTION =
 export const GATEWAY_URL_STAGING = process.env.NEXT_PUBLIC_GATEWAY_URL_STAGING || 'https://safe-client.staging.5afe.dev'
 
 // Status page
-export const STATUS_PAGE_URL = process.env.NEXT_PUBLIC_SAFE_STATUS_PAGE_URL || 'https://status.safe.global'
+export const STATUS_PAGE_URL = process.env.NEXT_PUBLIC_SAFE_STATUS_PAGE_URL || 'https://status-app.safe.mantracha.in'
 
 // Magic numbers
 export const POLLING_INTERVAL = 15_000
